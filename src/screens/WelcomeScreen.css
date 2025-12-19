@@ -1,0 +1,77 @@
+.welcome-screen {
+  min-height: 100vh;
+  background-color: #faf9f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.welcome-content {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.welcome-spacer {
+  flex: 1;
+  min-height: 80px;
+}
+
+.welcome-text {
+  margin-bottom: 64px;
+}
+
+.app-name {
+  font-size: 48px;
+  font-weight: 300;
+  color: #2c2c2c;
+  letter-spacing: 2px;
+  margin-bottom: 32px;
+  font-family: 'Inter', sans-serif;
+}
+
+.tagline-primary {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  letter-spacing: 0.2px;
+}
+
+.tagline-secondary {
+  font-size: 16px;
+  font-weight: 300;
+  color: #6b6b6b;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.btn-begin {
+  background-color: #d4a574;
+  color: #ffffff;
+  padding: 18px 56px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.4s ease;
+  box-shadow: 0 2px 12px rgba(212, 165, 116, 0.2);
+  cursor: pointer;
+}
+
+.btn-begin:hover {
+  background-color: #c89664;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(212, 165, 116, 0.25);
+}
+
+.btn-begin:active {
+  transform: translateY(0);
+}
+
+

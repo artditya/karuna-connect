@@ -1,0 +1,117 @@
+.ask-screen {
+  min-height: 100vh;
+  background-color: #faf9f7;
+  padding: 40px 24px;
+}
+
+.ask-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.ask-header {
+  font-size: 24px;
+  font-weight: 400;
+  color: #2c2c2c;
+  text-align: center;
+  margin-bottom: 48px;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+.preloaded-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.question-card {
+  background-color: #ffffff;
+  border: 1px solid #e8e0d6;
+  border-radius: 16px;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #4a4a4a;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  line-height: 1.5;
+}
+
+.question-card:hover {
+  background-color: #faf9f7;
+  border-color: #d4a574;
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(212, 165, 116, 0.1);
+}
+
+.question-card:active {
+  transform: translateX(2px);
+}
+
+.question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.question-input {
+  background-color: #ffffff;
+  border: 1px solid #e8e0d6;
+  border-radius: 16px;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #2c2c2c;
+  resize: none;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+}
+
+.question-input:focus {
+  border-color: #d4a574;
+  box-shadow: 0 2px 8px rgba(212, 165, 116, 0.1);
+  outline: none;
+}
+
+.question-input::placeholder {
+  color: #a0a0a0;
+  font-style: italic;
+}
+
+.btn-submit-question {
+  background-color: #d4a574;
+  color: #ffffff;
+  padding: 16px 40px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(212, 165, 116, 0.15);
+  cursor: pointer;
+  align-self: center;
+  min-width: 120px;
+}
+
+.btn-submit-question:hover:not(:disabled) {
+  background-color: #c89664;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(212, 165, 116, 0.2);
+}
+
+.btn-submit-question:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-submit-question:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
